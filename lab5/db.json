@@ -1,0 +1,49 @@
+{
+    "/models": {
+        "get": {
+            "data": [
+                {
+                    "id": 1,
+                    "name": "BMW M5",
+                    "year": 2024,
+                    "engine": "Бензин",
+                    "price": "12 млн ₽"
+                },
+                {
+                    "id": 2,
+                    "name": "Toyota Camry",
+                    "year": 2023,
+                    "engine": "Гибрид",
+                    "price": "4 млн ₽"
+                },
+                {
+                    "id": 3,
+                    "name": "Mercedes C-Class",
+                    "year": 2024,
+                    "engine": "Бензин",
+                    "price": "7 млн ₽"
+                },
+                {
+                    "id": 4,
+                    "name": "Tesla Model S",
+                    "year": 2024,
+                    "engine": "Электро",
+                    "price": "10 млн ₽"
+                },
+                {
+                    "id": 5,
+                    "name": "Audi A6",
+                    "year": 2023,
+                    "engine": "Дизель",
+                    "price": "6 млн ₽"
+                }
+            ]
+        }
+    },
+    "/applications": {
+        "post": {
+            "success": true,
+            "message": "Заявка успешно отправлена!"
+        }
+    }
+}
